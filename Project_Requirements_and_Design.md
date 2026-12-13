@@ -89,7 +89,7 @@
 
 ![进制转换原理图](assets/flow.png)
 
-> 图 1：进制转换原理示意图（**提交前请替换为你们自绘的高清图**，建议同时补充一张真实运行截图 `assets/screenshot.png`）
+> 图 1：进制转换原理示意图
 
 ---
 
@@ -227,7 +227,7 @@ class StepRecord:
 ### 6.1 目录结构
 
 ```
-base-converter-demo/
+Henu-group-test/
 ├── main.py                     # 程序入口，仅负责创建窗口与启动
 ├── core/
 │   ├── __init__.py
@@ -271,11 +271,11 @@ base-converter-demo/
 
 | 姓名 | 学号 | 组内角色 | Git 分支 | 任务分工与交付物 |
 | ---- | ---- | ---- | ---- | ---- |
-| 管锦明 | — | 项目经理 / 文档负责人 | `main`、`docs/requirements` | 进度统筹与任务拆解；编写并维护《项目需求与设计文档》《README.md》；组织 Code Review 与 PR 合并；汇总 AI 结对编程记录 |
-| 高蒙 | — | 核心算法工程师 | `feature/core-convert` | 实现 `core/converters.py` 三个算法与 `models.py`；保证算法层零 UI 依赖；编写算法说明与中文注释 |
-| 李秀铮 | — | 校验与质量工程师 | `feature/input-validation` | 实现 `core/validators.py` 与异常体系；设计边界用例；编写 `tests/` 单元测试与 `docs/test-report.md` |
-| 宋雨彤 | — | UI / 交互设计师 | `feature/ui-layout`、`feature/step-visual` | 绘制界面原型；实现 `ui/app.py` 布局与 `ui/theme.py`；实现单步/自动播放与 `ui/widgets.py` 可视化组件 |
-| 张淑涵 | — | Git 协作 / 演示负责人 | `feature/tests-readme` | 仓库初始化、分支规范制定、组织合并冲突演练与记录；录制课堂演示视频；整理提交材料清单 |
+| 管锦明 | 2610250052 | 项目经理 / 文档负责人 | `main`、`docs/requirements` | 进度统筹与任务拆解；编写并维护《项目需求与设计文档》《README.md》；组织 Code Review 与 PR 合并；汇总 AI 结对编程记录 |
+| 高蒙 | 2610250084 | 核心算法工程师 | `feature/core-convert` | 实现 `core/converters.py` 三个算法与 `models.py`；保证算法层零 UI 依赖；编写算法说明与中文注释 |
+| 李秀铮 | 2610250072 | 校验与质量工程师 | `feature/input-validation` | 实现 `core/validators.py` 与异常体系；设计边界用例；编写 `tests/` 单元测试与 `docs/test-report.md` |
+| 宋雨彤 | 2610250310 | UI / 交互设计师 | `feature/ui-layout`、`feature/step-visual` | 绘制界面原型；实现 `ui/app.py` 布局与 `ui/theme.py`；实现单步/自动播放与 `ui/widgets.py` 可视化组件 |
+| 张淑涵 | 2610250398 | Git 协作 / 演示负责人 | `feature/tests-readme` | 仓库初始化、分支规范制定、组织合并冲突演练与记录；录制课堂演示视频；整理提交材料清单 |
 
 **协作原则**：
 

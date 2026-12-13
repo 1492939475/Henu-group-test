@@ -56,3 +56,9 @@ desktop.ini
 *.log
 *.tmp
 tmp/
+
+# 个人隐私数据，禁止入库
+*.xls
+*.xlsx
+*.csv
+students.json
