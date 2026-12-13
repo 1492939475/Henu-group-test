@@ -1,19 +1,10 @@
-<!--
-修订说明（提交前请删除本注释）：
-1. 全文由「C 语言控制台程序」改为「Python + Tkinter 桌面可视化演示程序」，与《实验环境与工具准备》中"推荐使用 Python（可选 Tkinter）"一致。
-2. 补全评分表要求但原稿缺失的章节：项目背景与目标、界面设计、技术选型、核心算法与数据结构、模块划分、Git 协作规范、测试用例、里程碑、风险对策。
-3. 补充 Markdown 排版要素：多级标题、有序/无序列表、加粗强调、表格、图片、代码块。
-4. 成员姓名去掉了原稿末尾的序号（管锦明1 → 管锦明），并新增"学号""Git 分支""交付物"三列。
-5. 待你手工补：各成员学号、Git 仓库链接、两张图片（架构图 + 界面截图）。
--->
-
 # 多进制转换过程可视化演示器
 ## 项目需求与设计文档
 
 **项目组**：第 X 组（组名待定）
 **课程**：《计算机与专业基础研讨》
 **知识点归属**：进位计数制 · 基数与位权 · 进制间转换（教材第 2 章）
-**仓库地址**：`https://gitee.com/xxxxxx/base-converter-demo`（待填，需设为**公开**）
+**仓库地址**：https://github.com/1492939475/Henu-group-test （公开）
 **文档版本**：v2.0（对应选题审核后的修订稿）
 
 ---
@@ -112,7 +103,7 @@
 | GUI 框架 | `tkinter` / `ttk` | 标准库自带，**无需 pip 安装**，降低组内环境差异风险 |
 | 绘制 | `tkinter.Canvas` | 轻量，足以绘制位权表格、竖式、分组高亮框 |
 | 测试 | `unittest`（标准库） | 无需额外依赖，可直接 `python -m unittest` |
-| 版本控制 | Git + Gitee | 满足课程对托管平台与 PR 流程的要求 |
+| 版本控制 | Git + GitHub | 满足课程对托管平台与 PR 流程的要求 |
 | 打包（可选） | `PyInstaller` | 生成免环境运行的 `exe`，用于课堂演示兜底 |
 
 ### 4.2 运行环境
@@ -122,7 +113,7 @@
 python --version
 
 # 2. 克隆仓库
-git clone https://gitee.com/xxxxxx/base-converter-demo.git
+git clone https://github.com/1492939475/Henu-group-test.git
 cd base-converter-demo
 
 # 3. 启动（无第三方依赖，无需 pip install）
@@ -280,11 +271,11 @@ base-converter-demo/
 
 | 姓名 | 学号 | 组内角色 | Git 分支 | 任务分工与交付物 |
 | ---- | ---- | ---- | ---- | ---- |
-| 管锦明 | 待填 | 项目经理 / 文档负责人 | `main`、`docs/requirements` | 进度统筹与任务拆解；编写并维护《项目需求与设计文档》《README.md》；组织 Code Review 与 PR 合并；汇总 AI 结对编程记录 |
-| 高蒙 | 待填 | 核心算法工程师 | `feature/core-convert` | 实现 `core/converters.py` 三个算法与 `models.py`；保证算法层零 UI 依赖；编写算法说明与中文注释 |
-| 李秀铮 | 待填 | 校验与质量工程师 | `feature/input-validation` | 实现 `core/validators.py` 与异常体系；设计边界用例；编写 `tests/` 单元测试与 `docs/test-report.md` |
-| 宋雨彤 | 待填 | UI / 交互设计师 | `feature/ui-layout`、`feature/step-visual` | 绘制界面原型；实现 `ui/app.py` 布局与 `ui/theme.py`；实现单步/自动播放与 `ui/widgets.py` 可视化组件 |
-| 张淑涵 | 待填 | Git 协作 / 演示负责人 | `feature/tests-readme` | 仓库初始化、分支规范制定、组织合并冲突演练与记录；录制课堂演示视频；整理提交材料清单 |
+| 管锦明 | — | 项目经理 / 文档负责人 | `main`、`docs/requirements` | 进度统筹与任务拆解；编写并维护《项目需求与设计文档》《README.md》；组织 Code Review 与 PR 合并；汇总 AI 结对编程记录 |
+| 高蒙 | — | 核心算法工程师 | `feature/core-convert` | 实现 `core/converters.py` 三个算法与 `models.py`；保证算法层零 UI 依赖；编写算法说明与中文注释 |
+| 李秀铮 | — | 校验与质量工程师 | `feature/input-validation` | 实现 `core/validators.py` 与异常体系；设计边界用例；编写 `tests/` 单元测试与 `docs/test-report.md` |
+| 宋雨彤 | — | UI / 交互设计师 | `feature/ui-layout`、`feature/step-visual` | 绘制界面原型；实现 `ui/app.py` 布局与 `ui/theme.py`；实现单步/自动播放与 `ui/widgets.py` 可视化组件 |
+| 张淑涵 | — | Git 协作 / 演示负责人 | `feature/tests-readme` | 仓库初始化、分支规范制定、组织合并冲突演练与记录；录制课堂演示视频；整理提交材料清单 |
 
 **协作原则**：
 
@@ -329,7 +320,7 @@ test(core): 覆盖 2/8/10/16 进制全组合转换
 ### 8.3 Pull Request 流程
 
 1. 从 `main` 切出功能分支 → 本地开发 → 提交并推送；
-2. 在 Gitee 发起 PR，**模板填写**：改动内容、测试情况、截图（涉及 UI 时必填）；
+2. 在 GitHub 发起 Pull Request，**模板填写**：改动内容、测试情况、截图（涉及 UI 时必填）；
 3. 至少 1 名组员 Review，**禁止自我合并**；
 4. 项目经理合并到 `main`，删除功能分支。
 
@@ -406,6 +397,6 @@ test(core): 覆盖 2/8/10/16 进制全组合转换
 4. Git 官方文档：[分支与合并](https://git-scm.com/book/zh/v2)
 5. 可视化参考：[`Learn Git Branching`](https://learngitbranching.js.org/?locale=zh_CN)（分支模型交互演示，作为交互设计参考）
 
-![界面布局参考](assets/ui_mockup.png)
+![运行截图](assets/screenshot.png)
 
-> 图 2：界面布局草图（**提交前请替换为 `ui/theme.py` 定稿后导出的真实截图**）
+> 图 2：程序实际运行界面
