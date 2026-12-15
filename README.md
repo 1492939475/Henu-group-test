@@ -106,7 +106,18 @@ Henu-group-test/
 
 提交信息遵循 `type(scope): 中文简述`，例如 `feat(core): 实现除基取余算法并输出分步记录`；代码进入 `main` 前需经过 Pull Request 与至少一名组员 Review。
 
-> 合并冲突演练记录（`git log --graph`、冲突截图与解决说明）待补充到本节。
+### 合并冲突演练记录
+
+- **冲突文件**：`ui/theme.py` 第 10 行 `WINDOW_SUBTITLE`
+- **制造方式**：宋雨彤（分支 `conflict/song`）与张淑涵（分支 `conflict/zhang`）基于同一提交 `408439b` 分别修改同一行。先合并张淑涵的 PR #5 后，宋雨彤的 PR #6 立即提示 “This branch has conflicts that must be resolved”。
+- **解决方式**：宋雨彤本地执行 `git fetch origin` 与 `git rebase origin/main`，在 VS Code 中识别 `<<<<<<< HEAD` 冲突标记，与张淑涵协商后统一保留「配套教材《计算机与专业基础研讨》第 2 章 · 2/8/10/16 进制相互转换」，删除标记后执行 `git add ui/theme.py`、`git rebase --continue`，再执行 `git push --force-with-lease`，PR #6 顺利合并。
+- **证据截图**：
+
+  ![PR 冲突提示](assets/conflict-pr.png)
+
+  ![VS Code 冲突标记](assets/conflict-vscode.png)
+
+  ![提交图谱](assets/conflict-graph.png)
 
 ## 贡献者
 
