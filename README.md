@@ -127,3 +127,9 @@ Henu-group-test/
 ## 开源协议
 
 本项目基于 [MIT License](https://opensource.org/licenses/MIT) 开源，欢迎用于课程学习与教学演示。
+
+## 我的测试记录
+
+- 2026-12-13 在 Windows 上运行 `python main.py`，程序正常启动。
+- 输入 `1101`（二进制）转十进制，分 5 步，结果为 `13`，与手算一致。
+- 运行 `python -m unittest discover -s tests -v`，31 个用例全部通过并显示 OK。
