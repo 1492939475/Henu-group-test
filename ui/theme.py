@@ -7,7 +7,7 @@ import tkinter as tk
 from tkinter import ttk
 
 WINDOW_TITLE = "多进制转换过程可视化演示器"
-WINDOW_SUBTITLE = "配套教材《计算机与专业基础研讨》第 2 章 · 2/8/10/16 进制相互转换"
+WINDOW_SUBTITLE = "配套教材《计算机与专业基础研讨》第 2 章 · 进制转换（张淑涵）"
 WINDOW_SIZE = "1100x720"
 WINDOW_MIN_SIZE = (980, 660)
 
