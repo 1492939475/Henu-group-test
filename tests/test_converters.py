@@ -145,6 +145,9 @@ class AllCombinationTests(unittest.TestCase):
                 self.assertEqual(convert(to_text(value, 8), 8, 2).result, bits)
                 self.assertEqual(convert(to_text(value, 16), 16, 2).result, bits)
 
+    def test_binary_100_to_decimal(self):
+        """二进制 100 应转换为十进制 4。"""
+        self.assertEqual(convert("100", 2, 10).result, "4")
 
 if __name__ == "__main__":
     unittest.main()
