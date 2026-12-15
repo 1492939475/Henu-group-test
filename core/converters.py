@@ -1,7 +1,7 @@
-"""三个核心转换算法。
+"""三个核心转换算法（位权展开、除基取余、分组快捷法）。
 
-全部为纯函数：输入数字串与进制，输出 ConversionResult（含分步记录），
-不 import tkinter，可在无图形环境下独立单元测试。
+全部是纯函数：输入数字串与进制，输出 ConversionResult（含分步记录）。
+本模块不依赖 tkinter，可在无图形环境下独立测试。
 """
 
 from dataclasses import replace
